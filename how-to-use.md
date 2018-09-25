@@ -1,5 +1,6 @@
 # Check your CPU architecture
-cat /proc/cpuinfo
+`cat /proc/cpuinfo`
+
 Currently, we only support associative cache without partition. We tested in Intel Xeon X5550 which uses Nehalem architecture. Your CPU may not be supported if it uses a newer model than Nehalem.
 
 # Check your Cache spec
@@ -9,7 +10,7 @@ Currently, we only support associative cache without partition. We tested in Int
 
 # Check your cachebar status
 
-cat /proc/sclock_control
+`cat /proc/sclock_control`
 
 # VM Problems
 If you use the QEMU to try CacheBar, cacheability management component will not work properly due to the incorrect physical page in VM.
