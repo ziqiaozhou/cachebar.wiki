@@ -1,3 +1,10 @@
+
+# Status 
+
+| Ubuntu x86_64 |
+| ------------- |
+|![](https://travis-ci.org/ziqiaozhou/cachebar.svg?branch=master)||
+
 # Install
 * Config kernel  
 ```make O=../linux-build/kvm  x86_64_defconfig
