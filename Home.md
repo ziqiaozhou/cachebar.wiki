@@ -8,7 +8,7 @@
 # Install
 * Config kernel  
 ```make O=../linux-build/kvm  x86_64_defconfig
- make O=../linux-build/kvm  kvmconfig
+ make O=../linux-build/kvm  kvmconfig % use this only if you want it run using KVM
  make O=../linux-build/kvm  menuconfig
  ```
 select general setup -> control group support -> memory resource controller for C G
